@@ -5,5 +5,3 @@ h2. Github:
 h2. SourceForge:
 
 * "mailing lists":https://sourceforge.net/mailarchive/forum.php?forum_name=fx2lib-devel
-* "bug/issue tracker":https://sourceforge.net/tracker2/?group_id=247216&atid=1126193
-* "Wiki":http://fx2lib.wiki.sourceforge.net
